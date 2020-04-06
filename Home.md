@@ -1,13 +1,20 @@
 # Bienvenido a los Grupos de trabajo COVID-19
 
-## Organización
-
 1. Participación
 2. Código de conducta
-3. Temas
+3. Grupos de trabajo
 4. Participación
-5. Sistema de organización
+5. Organización
 6. Eventos futuros
+
+## Participación
+
+Los siguientes grupos de trabajo se encuentran abiertos a la participación de cualquier alumno o ex-alumno de la Universidad de Oviedo, perteneciente a cualquier titulación. A través del siguiente formulario se puede solicitar formar parte de uno o varios de los grupos activos .
+
+[Formulario de participación](https://forms.office.com/Pages/ResponsePage.aspx?id=o3TqBcWSMUyXipJcPHmc0IIN_WJ-baNNtaLSwBrc_ZpUN0QxSVY3TjZFUEEzTUo2QjFHNlVIV0xIQi4u)
+
+El objetivo de estos grupos es crear nuevas herramientas útiles para mitigar o controlar algunos de los efectos de la actual pandemia del COVID-19.
+
 
 ## Código de conducta
 
@@ -15,7 +22,7 @@ Queremos declarar que queremos ser inclusivos; No aprobamos el comportamiento in
 
 Sea útil, considerado, amigable y respetuoso con todos los demás participantes y respete el medio ambiente. No toleramos el acoso o el comportamiento ofensivo en nuestra conferencia. Lo consideramos en contra de nuestros valores como seres humanos. Expresamos nuestro apoyo firme e inequívoco a la conducta ejemplar de todos los participantes. 
 
-## Temas
+## Grupos de trabajo
 
 * **Sistemas para automatizar controles policiales** En lugar de llevar la autorización en papel o pdf (en el móvil), se sube la autorización a la nube, genera un QR. Esto permitiría que se pueda mostrar un código QR al policía verificable con la descarga del documento, sistema similar a https://www.tagmydoc.com/
 * **Información actualizada de los supermercados** Permite que los usuarios notifiquen si un supermercado no tiene existencias de productos concretos, también el tiempo medio de espera de la cola. Los datos recolectados son mostrados de amena apropiada a los usuarios de la aplicación.
@@ -23,3 +30,9 @@ Sea útil, considerado, amigable y respetuoso con todos los demás participantes
 * **Sistema de alertas/comunicaciones push** Sistema que facilite la recepción inmediata de alertas importantes. Ya ha sido implementado en algunos ayuntamientos como Avilés pero por medio de SMS en lugar de una aplicación movil.
 * **Acompañamiento telefónico** Aplicación que registra a voluntarios que se puedan poner a disposición de recibir llamadas para ayudar a otros que necesiten hablar o se sientan solos. Posibilidad de chat dentro de la propia aplicación.
 * **Mapa con posibles casos activos y otras visualizaciones** Aplicación que permita registrar de forma anónima en que zona de las ciudades se encuentran las personas confirmadas o personas que registren sintomas.
+
+[Propuesta de grupos de trabajo](https://forms.office.com/Pages/ResponsePage.aspx?id=o3TqBcWSMUyXipJcPHmc0IIN_WJ-baNNtaLSwBrc_ZpUREFETE5RWUczS05VNlNUSzA2VjhBUDZZNS4u)
+
+## Organización
+
+Los grupos de trabajo pueden hacer uso de la herramienta [Microsoft Teams](https://products.office.com/es-es/microsoft-teams/group-chat-software) para sus reuniones y labores de comunicación. Cada grupo dispondrá de varios mentores encargados de dar soporte y orientaciones a los integrantes.
