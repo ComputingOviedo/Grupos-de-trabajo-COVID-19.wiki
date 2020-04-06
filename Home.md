@@ -11,6 +11,7 @@
 ## Código de conducta
 
 Queremos declarar que queremos ser inclusivos; No aprobamos el comportamiento inapropiado. Cumplimos con un código de conducta:
+
 Sea útil, considerado, amigable y respetuoso con todos los demás participantes y respete el medio ambiente. No toleramos el acoso o el comportamiento ofensivo en nuestra conferencia. Lo consideramos en contra de nuestros valores como seres humanos. Expresamos nuestro apoyo firme e inequívoco a la conducta ejemplar de todos los participantes. 
 
 ## Temas
