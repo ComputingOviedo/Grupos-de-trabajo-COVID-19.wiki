@@ -2,11 +2,12 @@
 
 ## Organización
 
-1. Agenda
-2. Temas
-3. Participación
-4. Sistema de organización
-5. Eventos futuros
+1. Participación
+2. Código de conducta
+3. Temas
+4. Participación
+5. Sistema de organización
+6. Eventos futuros
 
 ## Código de conducta
 
