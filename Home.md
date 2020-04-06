@@ -36,3 +36,7 @@ Sea útil, considerado, amigable y respetuoso con todos los demás participantes
 ## Organización
 
 Los grupos de trabajo pueden hacer uso de la herramienta [Microsoft Teams](https://products.office.com/es-es/microsoft-teams/group-chat-software) para sus reuniones y labores de comunicación. Cada grupo dispondrá de varios mentores encargados de dar soporte y orientaciones a los integrantes.
+
+## Futuros eventos
+
+Los resultados de los trabajos más significativos realizados por los diferentes grupos podrán ser expuestos en una conferencia.
