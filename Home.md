@@ -1,6 +1,6 @@
 # Bienvenido a los Grupos de trabajo COVID-19
 
-![](https://ingenieriainformatica.uniovi.es/image/image_gallery?img_id=5435634&t=1584963551956)
+![](https://ingenieriainformatica.uniovi.es/c/document_library/get_file?uuid=bcf1023a-f31d-43d4-920e-047d0f8d3e8f&groupId=780436)
 
 1. Participación
 2. Código de conducta
