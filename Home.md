@@ -26,7 +26,7 @@ Sea útil, considerado, amigable y respetuoso con todos los demás participantes
 
 ## Grupos de trabajo
 
-* **Sistemas para automatizar controles policiales** En lugar de llevar la autorización en papel o pdf (en el móvil), se sube la autorización a la nube, genera un QR. Esto permitiría que se pueda mostrar un código QR al policía verificable con la descarga del documento, sistema similar a https://www.tagmydoc.com/
+* **Sistemas para automatizar controles policiales** En lugar de llevar la autorización en papel o pdf (en el móvil), se sube la autorización a la nube, genera un QR. Esto permitiría que se pueda mostrar un código QR al policía verificable con la descarga del documento, sistema similar a https://www.tagmydoc.com/  . En una segunda fase podría evolucionar en sistemas con más funcionalidad que permitiese gestionar de forma automatizada los datos de los permisos.
 * **Información actualizada de los supermercados** Permite que los usuarios notifiquen si un supermercado no tiene existencias de productos concretos, también el tiempo medio de espera de la cola. Los datos recolectados son mostrados de manera apropiada a los usuarios de la aplicación.
 * **Mapa de zonas calientes** Muestra de forma visual en un mapa las zonas más afectadas por el COVID-19 dentro de la comunidad.
 * **Sistema de alertas/comunicaciones push** Sistema que facilite la recepción inmediata de alertas importantes. Ya ha sido implementado en algunos ayuntamientos como Avilés pero por medio de SMS en lugar de una aplicación movil.
