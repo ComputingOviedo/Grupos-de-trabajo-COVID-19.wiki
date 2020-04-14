@@ -32,6 +32,7 @@ Sea útil, considerado, amigable y respetuoso con todos los demás participantes
 * **Sistema de alertas/comunicaciones push** Sistema que facilite la recepción inmediata de alertas importantes. Ya ha sido implementado en algunos ayuntamientos como Avilés pero por medio de SMS en lugar de una aplicación movil.
 * **Acompañamiento telefónico** Aplicación que registra a voluntarios que se puedan poner a disposición de recibir llamadas para ayudar a otros que necesiten hablar o se sientan solos. Posibilidad de chat dentro de la propia aplicación.
 * **Mapa con posibles casos activos y otras visualizaciones** Aplicación que permita registrar de forma anónima en que zona de las ciudades se encuentran las personas confirmadas o personas que registren sintomas.
+* **Mejorar la información que el gobierno del Principado de Asturias para poder tomar decisiones mejor informadas** creación de un cuadro de mando alimentado con datos de orígenes diversos como información de movilidad, concejos o generados los propios habitantes de forma individual. Incluyendo: 1) Recogida de información, 2) (Pre)procesado y modelado de los datos, 3) Visualización de datos y predicciones y 4) Herramienta What-if de predicción de escenarios
 
 [Propuesta de grupos de trabajo](https://forms.office.com/Pages/ResponsePage.aspx?id=o3TqBcWSMUyXipJcPHmc0IIN_WJ-baNNtaLSwBrc_ZpUREFETE5RWUczS05VNlNUSzA2VjhBUDZZNS4u)
 
